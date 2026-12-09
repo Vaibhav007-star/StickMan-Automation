@@ -13,3 +13,6 @@ __pycache__/
 *$py.class
 *.egg-info/
 .pytest_cache/
+
+# Rendered video outputs (exceed GitHub 100 MB limit)
+*.mp4
